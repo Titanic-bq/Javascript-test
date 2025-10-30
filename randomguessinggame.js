@@ -4,11 +4,11 @@ const answer =
   Math.floor(Math.random() * (maxNumber - minNumber + 1)) + minNumber;
 const maxAttempts = 5;
 
-(loop)(maxAttempts >= 5); {
+loop(maxAttempts >= 5);
+{
   let guess = Number(window.prompt("Arva number 1 kuni 100"));
   if (guess === answer) {
     window.alert("Sa vastasid õigesti!");
-    break;
   } else if (guess < answer) {
     window.alert("liiga vähe");
   } else if (guess > answer) {
@@ -21,8 +21,6 @@ const maxAttempts = 5;
 }
 
 console.log(answer);
-
-
 
 /*(loop)(maxAttempts >= 5) {
 
